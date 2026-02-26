@@ -44,7 +44,6 @@ nosetests.xml
 .cache
 .DS_Store
 MANIFEST
-Sphinx
 OldDocs
 new_Sphinx
 OldFiles

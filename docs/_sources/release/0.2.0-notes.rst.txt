@@ -1,0 +1,45 @@
+==========================
+PyFrac 0.2.0 Release Notes
+==========================
+
+..contents::
+
+PyFrac 0.2.0 adds the UT Fracture Model for unsteady hydraulic simulations and includes new modules for the fate model, moving the fate calculations outside of TAMOC and into the PyFrac package.
+
+Release highlights:
+
+  - Adds the UT Fracture Model
+  - Includes the fate model simulation module
+
+New Features
+============
+
+UT Fracture Model
+-----------------
+
+The UT Fracture Model module performs unsteady simulations of hydraulic flow
+of hydrocarbons through subsurface fractures. It comprises two modules: the
+`ut_model` module, which defines the main user interface to the model, and
+the `utf` module, which contains the numerical solution to the hydraulic
+simulation.
+
+Fate Model
+----------
+
+This release also moves the `subsurface_fracture_model` module code from
+TAMOC to PyFrac, initializing the `fate_model` module. The main purpose to do
+this is to have all subsurface fracture model code together in one package
+and to be able to share common code actions across multiple modules within a
+single package.
+
+Other Changes
+=============
+
+None to report
+
+Authors
+=======
+
+This package is created and maintained by Scott A. Socolofsky, Texas A&M
+University, <socolofs@tamu.edu>.
+     

@@ -1,0 +1,61 @@
+==========================
+PyFrac 0.1.0 Release Notes
+==========================
+
+..contents::
+
+PyFrac 0.1.0 is the initial release PyFrac package. This release brings
+together the Python modules created for the steady-state hydraulic model and
+the equations of state models. The fate model remains a part of the TAMOC
+model system.
+
+Release highlights:
+
+  - Installation uses the legacy `setup.py` approach.  
+  - The package includes the steady-state hydraulic model and scripts to 
+    handle the equations-of-state taking input from PVT Sim and utilizing
+    functions from TAMOC
+  - The intent of this package was to make the main modules that do the 
+    numerical work to stand alone in a Python package so that simulation
+    scripts that run actual simulations could be stored in separate directory
+    structures.
+
+New Features
+============
+
+Installation using `setup.py`
+-----------------------------
+
+This first release of PyFrac creates a Python package using the legacy
+approach relying on `setup.py`. This was a first step to get the numerical
+modules separated from the simulation scripts so that multiple copies of the
+hydraulic and equations-of-state models would not have to be caried with the
+simulation scripts. This also provides an initial framework for building out
+the full-scale PyFrac package to come.
+
+Steady-State Hydraulic Model
+----------------------------
+
+This release includes the Siahaan steady-state hydraulic model, which also
+includes a framework for reading and storing rock and simulation property
+data.
+
+Equations-of-state Models
+-------------------------
+
+The equations-of-state are taken from TAMOC, a separate open-source Python
+package. This release of PyFrac includes the functions to read in petroleum
+property data from PVT Sim and manipulate that data to create oil objects
+from the TAMOC `dbm` module.
+
+Other Changes
+=============
+
+None to report
+
+Authors
+=======
+
+This package is created and maintained by Scott A. Socolofsky, Texas A&M
+University, <socolofs@tamu.edu>.
+     
