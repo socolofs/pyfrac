@@ -1,0 +1,59 @@
+==========================
+PyFrac 0.3.0 Release Notes
+==========================
+
+..contents::
+
+PyFrac 0.3.0 is the first full-functioning release of the modeling suite.  It includes an updated installation approach using modern Python architecture, a complete set of simulation modules, and a new set of unit test.
+
+Release highlights:
+
+  - Installation using Meson and `pyprojects.toml`.  This is the modern 
+    approach to Python package management.
+  - Introduced an `environment.yml` file to capture all of the package        
+    dependencies, including the dependencies for installing TAMOC.
+  - Added a full suite of unit tests.
+
+New Features
+============
+
+Installation using Meson
+------------------------
+
+Modern Python package management should use `pip` and `pyproject.toml` to
+manage the package installation. Various backend options are available to
+build the module. Meson is a powerful, full-featured backend that was
+recently adopted by TAMOC to overcome difficulties in installing the Fortran
+aspects of TAMOC. Using that experience, PyFrac was upgraded to use
+`pyproject.toml` with the Meson backend. This gives a flexible, up-to-date
+installation platform that should persist well into future releases of
+Python. The `readme.rst` file includes a full set of installation
+instructions using `pip`.
+
+Environment.yml
+---------------
+
+PyFrac depends on a small list of other third-party Python packages,
+including Numpy, Scipy, Matplotlib, and others. The `environment.yml` file
+lists these dependencies in a fashion that can be used by `conda` to install
+all package dependencies in a new virtual Python environment with one
+command. See the `readme.rst` file for instructions on using the
+`environment.yml` file to install PyFrac in its own virtual Python
+environment.
+
+Unit Test
+---------
+
+Since PyFrac was built up over time with different approaches to each module, there is the need to refactor the code to have a more coherent, unified interface to the models.  These models all ought to interact in more natural ways.  To ensure that the working and tested modules that already exist are not wronly altered during this refactoring, a comprehensive set of unit tests were created.  Unit test are an important part of any Python package as they are a quick means to see how future changes may adversely affect the package and an efficient way to bring future releases into compliance with current, known solutions.  These unit tests test the steady-state hydraulic model, the unsteady hydraulic model, and the fate model.  
+
+Other Changes
+=============
+
+None to report
+
+Authors
+=======
+
+This package is created and maintained by Scott A. Socolofsky, Texas A&M
+University, <socolofs@tamu.edu>.
+     

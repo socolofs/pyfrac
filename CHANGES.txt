@@ -1,0 +1,25 @@
+V1.0.0, June 20, 2025 --
+  + First complete model version with finalized modules
+  + Completed the model documentation, all tests, and example scripts.
+  + Validated installation on MacOS and Windows
+V0.3.0, May 21, 2025 --
+  + Changed the installation to use Meson for the backend.  Also, moved the
+    example scripts from ./bin/ to ./examples/.  Using Meson, we have 
+    meson.build files in the root directory and in the main project directory.
+    Use the meson_options.txt file to define build options; tach.toml is 
+    copied from the Scipy build.
+  + Added an environment.yml file to define all dependencies needed to create
+    a virtual conda/mambe environment that includes everything needed for this
+    package and TAMOC, which is a dependency of this package.
+  + Added a full suite of unit tests.  These were created so that as the 
+    package was refined to have a single user interface to both the Siahaan
+    steady state model and the UT Fracture Model, no errors in the model 
+    simulation would occur.
+
+V0.2.0, April 21, 2025 --
+  + Added the UT Fracture Model and created the coupling code that allows that
+    model to run in dynamic coupling with the Fate Model.
+
+V0.1.0, March 31, 2025 --
+   Original release
+   

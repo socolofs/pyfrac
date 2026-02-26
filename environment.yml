@@ -1,0 +1,30 @@
+# Please refer to https://github.com/socolofs/tamoc/README.rst
+# To use:
+#   $ conda env create -f environment.yml  # `mamba` works too for this command
+#   $ conda activate tamoc-e
+#
+name: pyfrac
+channels:
+  - conda-forge
+dependencies:
+  - "python>=3.11"
+  - "meson>=1.5.0"
+  - "meson-python=0.15.0"
+  - ninja
+  - numpy
+  - pkg-config
+# For running tests
+  - pytest
+# For compatability with the full tamoc package
+  - "numpy>=1.25.2"
+  - "scipy>=1.13.0"
+  - netCDF4
+  - xarray
+  - matplotlib
+# Tools to read Excel files
+  - pandas
+  - openpyxl
+# Tools to save UT Model grid objects
+  - pyyaml
+# Convenience tools for a usable Python development environment
+  - ipython 

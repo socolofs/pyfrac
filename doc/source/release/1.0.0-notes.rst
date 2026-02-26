@@ -1,0 +1,57 @@
+==========================
+PyFrac 1.0.0 Release Notes
+==========================
+
+..contents::
+
+PyFrac 1.0.0 is the first full-featured release of the model.  This release includes all simulation modules, tools to import model inputs in various formats, and tools to sequentially run models from a single input structure.  This release also includes a complete set of documentation, example scripts, and unit tests for all features.  
+
+Release highlights:
+
+  - Finalized versions of all simulation modules
+  - Tools developed to ingest all expected data input types and to exchange 
+    model simulation data among models (e.g., to initialize a steady-state 
+    model from the same set of inputs as an unsteady simulation).
+  - Validated installation on MacOS and Windows
+
+New Features
+============
+
+Finalized Simulation Modules
+----------------------------
+
+The complete PyFrac suite includes three simulation models: the
+`siahaan_model` for steady-state hydraulic simulations, the `ut_model` for
+unsteady hydraulic simulations, and the `fate_model` for computing the fate
+of petroleum fluids associated with transport driven by solutions from either
+of the hydraulic models. A fourth module, the `model_coupling` module, also
+allows for dynamically-coupled simulations of the `fate_model` with either of
+the hydraulic models. All of these modules are included in the present
+package.
+
+Data Manipulation Tools
+-----------------------
+
+Several additional package modules aid in common tasks associated with the simulation models.
+
+  - `eos_tools` contains all of the functions needed to read PVT Sim petroleum property data, manipulate this data to create TAMOC equations-of-state objects, and to fit this models to solubility data predicted by PVT sim.
+  - `siahaan_tools` includes functions to manage rock and simulation input data from various sources, including user input data, Excel files of rock properties, and saved simulation input dictionaries. 
+  - `ut_tools` includes functions to transform data from the `siahaan_model` structure into input data for the `ut_model`.  This allows unsteady model runs to be initialized with solutions from the steady-state `siahaan_model`.  
+  - 'fate_tools' includes functions to utilize the hydraulic model simulation results within the fate model.
+
+Installation of Mac and PC
+--------------------------
+
+The full PyFrac package installation has been tested and validated on MacOS and Windows.  
+
+Other Changes
+=============
+
+Additional unit tests were included with each new model capability.  
+
+Authors
+=======
+
+This package is created and maintained by Scott A. Socolofsky, Texas A&M
+University, <socolofs@tamu.edu>.
+     
